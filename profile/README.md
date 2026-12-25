@@ -1,12 +1,8 @@
-# bored brained being 🧠💤
-
-<p>
-  <a href="https://www.youtube.com/@boredbrainedbeing"><img alt="YouTube" width="30px" style="padding-right:10px;" src="https://www.svgrepo.com/show/448261/youtube.svg"/></a>
-</p>
+# bored brained being 🧠💤 <img align="right" height="56" src="https://count.getloli.com/@boredbrainedbeing?name=boredbrainedbeing&theme=love-and-deepspace&padding=7&align=center&scale=1&pixeleted=1&darkmode=0&num=1">
 
 A bored brain that somehow manages to study, make things, play games, and maintain a 24x7 sleep schedule 😉<br/>
 💜 Weekend builds, home AI experiments, and free-tier tools that actually work (mostly built because I got curious at 2 AM)<br/>
-🎬 Build logs & tutorials coming to YouTube whenever I stop being too sleepy to edit 😭<br/>
+🎬 Build logs & tutorials coming to [YouTube](https://www.youtube.com/@boredbrainedbeing) whenever I stop being too sleepy to edit 😭<br/>
 
 ---
 
@@ -26,4 +22,4 @@ A bored brain that somehow manages to study, make things, play games, and mainta
 - 🎥 **Short build logs** — turning every weird rabbit hole into quick videos over on [`@boredbrainedbeing`](https://www.youtube.com/@boredbrainedbeing)
 - 🛠️ **Self-hostable mini tools** — clone it, plug in your own free-tier keys, keep your own data
 
-![](https://profile-view-ping.anu723jain.workers.dev/pixel.svg?label=boredbrainedbeing-org&tz=Asia/Kolkata)
+![](https://profile-view-ping.anu723jain.workers.dev/pixel.svg?label=PROFILE_boredbrainedbeing&tz=Asia/Kolkata)
