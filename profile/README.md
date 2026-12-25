@@ -1,4 +1,4 @@
-# bored brained being 🧠💤 <img align="right" height="56" src="https://count.getloli.com/@boredbrainedbeing?name=boredbrainedbeing&theme=love-and-deepspace&padding=7&align=center&scale=1&pixeleted=1&darkmode=0">
+# bored brained being 🧠💤 <img align="right" height="56" src="https://count.getloli.com/@boredbrainedbeing?name=boredbrainedbeing&theme=love-and-deepspace&padding=7&align=top&scale=1&pixeleted=1&darkmode=0">
 
 A bored brain that somehow manages to study, make things, play games, and maintain a 24x7 sleep schedule 😉<br/>
 💜 Weekend builds, home AI experiments, and free-tier tools that actually work (mostly built because I got curious at 2 AM)<br/>
